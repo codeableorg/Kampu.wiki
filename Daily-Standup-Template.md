@@ -1,4 +1,4 @@
-```md
+```markdown
 **Asistentes:**
 
 - Cristian
