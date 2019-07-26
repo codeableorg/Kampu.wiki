@@ -3,7 +3,6 @@
 
 - Cristian
 - Frank
-- Lían
 
 **¿Qué fue bien?**
 
