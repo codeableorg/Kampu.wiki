@@ -6,27 +6,27 @@
 
 **¿Qué fue bien?**
 
-- We didn't paralyze in the process. (Lian)				
-- We improved our technical skills especially in backend (Lian)				
-- Llegamos a tiempo para la demo(Cristian, Frank)				
-- Aplicamos varios temas que no veíamos hace tiempo(Cristian)				
-- Empezar con fuerza los primeros dias(Frank)
-- Apoyarnos entre los miembros del equipo(Frank)(Cristian)
-- Finalizar casi dos releases en una semana(Frank)
+- We didn't paralyze in the process
+- We improved our technical skills especially in backend
+- Llegamos a tiempo para la demo
+- Aplicamos varios temas que no veíamos hace tiempo
+- Empezar con fuerza los primeros días
+- Apoyarnos entre los miembros del equipo
+- Finalizar casi dos releases en una semana
 
 **¿Qué se puede mejorar?**
 
-- Merge unnecessary stories (Lian)(Cristian)
-- Improve our code reviews (Lian)
-- Pedir ayuda mediante slack(Cristian, Frank)
-- La interfaz gráfica del proyecto(Frank)(Cristian)
-- Reducir los bugs del proyecto(frank)(Cristian)
-- Sit in better places (Frank)
+- Merge unnecessary stories
+- Improve our code reviews
+- Pedir ayuda mediante Slack
+- La interfaz gráfica del proyecto
+- Reducir los bugs del proyecto
+- Sit in better places
 
 **¿Qué deberíamos mantener?**
 
-- Arrive early from each member. (Lian)
-- Apoyarnos entre los miembros del equipo(Frank)(Cristian)
-- Cuando nos enfrentamos a un problema, nos tomamos un descanso(Cristian)
-- Completar los user stories que nos propusimos(Cristian)
-- Two releases per week (Cristian)
+- Arrive early from each member
+- Apoyarnos entre los miembros del equipo
+- Cuando nos enfrentamos a un problema, nos tomamos un descanso
+- Completar los user stories que nos propusimos
+- Two releases per week
