@@ -3,23 +3,19 @@
 
 - Cristian
 - Frank
-- Lian
 
-**Qué hicieron Ayer?**
+**¿Qué hicieron Ayer?**
+
+- Cristian: 
+- Frank:  
+
+**¿Qué harán hoy?**
 
 - Cristian: 
 - Frank: 
-- Lian: 
 
-**Qué harán hoy?**
-
-- Cristian: 
-- Frank: 
-- Lian: 
-
-**Algún bloque?**
+**¿Algún bloque?**
 
 - Cristian: 
 - Frank: 
-- Lian: 
 ```
